@@ -1,0 +1,6 @@
+INICIO
+    ESCRIBIR "Ingrese la temperatura en grados Celsius:"
+    LEER celsius
+    fahrenheit <- (celsius * 9 / 5) + 32
+    ESCRIBIR "La temperatura en Fahrenheit es: ", fahrenheit
+FIN

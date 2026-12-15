@@ -1,0 +1,8 @@
+INICIO
+    ESCRIBIR "Ingrese la base del triángulo:"
+    LEER base
+    ESCRIBIR "Ingrese la altura del triángulo:"
+    LEER altura
+    area <- (base * altura) / 2
+    ESCRIBIR "El área del triángulo es: ", area
+FIN
